@@ -12,7 +12,7 @@ welcome-page8-your-privacy-respected = Tu privacidad respetada, <strong>automát
 welcome-page8-firefox-automatically-protects = { -brand-name-firefox } protege automáticamente tu privacidad, para que puedas vivir tu vida tranquilo cada vez que te conectas.
 welcome-page8-view-your-protection-report = Mira tu reporte de protección
 # "Enhanced Tracking Protection" is a feature name; it should be capitalized
-welcome-page8-enhanced-tracking-protection = Protección de seguimiento mejorada
+welcome-page8-enhanced-tracking-protection = Protección mejorada contra el rastreo
 welcome-page8-automatically-block-sites = Bloquea automáticamente los sitios para que no te sigan por Internet.
 welcome-page8-see-whats-blocked = Revisa lo que está bloqueado
 welcome-page8-mozilla-monitor = { -brand-name-mozilla-monitor }
