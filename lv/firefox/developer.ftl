@@ -21,7 +21,7 @@ firefox-developer-start-now = Sākt tagad
 firefox-developer-design-code-test = Dizains. Kods. Tests. Pilnveidošana.
 # Line break for visual formatting
 firefox-developer-build-and-perfect = Veidojiet un pilnveidojiet savas vietnes<br> ar { -brand-name-firefox-devtools }
-firefox-developer-inspector = Inspektors
+firefox-developer-inspector = Izpētītājs
 firefox-developer-inspect-and-refine = Pārbaudiet un pilnveidojiet kodu, lai izveidotu pikseļiem perfektus izkārtojumus.
 firefox-developer-learn-about-page-inspector = Uzziniet vairāk par lapu inspektoru
 firefox-developer-console = Konsole
