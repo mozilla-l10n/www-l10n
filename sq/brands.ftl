@@ -95,6 +95,7 @@
 -brand-name-solo-ai = Solo AI
 -brand-name-0din = 0DIN
 -brand-name-tabstack = Tabstack
+-brand-name-otari = Otari
 -brand-name-lumigator = Lumigator
 -brand-name-mdn-plus = MDN Plus
 -brand-name-mdn-web-docs = MDN Web Docs
@@ -105,6 +106,7 @@
 -brand-name-mozilla-accounts = Llogari Mozilla
 -brand-name-mozilla-builders = Mozilla Builders
 -brand-name-mozilla-ads = Mozilla Ads
+-brand-name-builders = Builders
 -brand-name-mozilla-ai-v2 = Mozilla.ai
 -brand-name-mozilla-ventures = Mozilla Ventures
 -brand-name-rise25 = Rise25

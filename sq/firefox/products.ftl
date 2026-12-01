@@ -13,6 +13,13 @@ firefox-products-products = Produkte
 firefox-products-firefox-beginning-v2 = { -brand-name-firefox } është vetëm fillimi.
 firefox-products-mozillas-family-of-products-sentence = Produktet e familjes { -brand-name-mozilla } janë të tërë të konceptuar për t’ju mbajtur më të parrezik dhe më të mençur në internet.
 
+## Section headings
+
+firefox-products-tabs-everyone = Për këdo
+firefox-products-tabs-business = Për biznes
+# Accessible name for the tab list grouping the sections above, read by screen readers.
+firefox-products-tabs-aria-label = Kategori produktesh
+
 ## Firefox
 
 firefox-products-firefox = { -brand-name-firefox }
@@ -22,6 +29,7 @@ firefox-products-get-the-browser-that-blocks = Merrni shfletuesin që bllokon ve
 
 firefox-products-firefox-focus = { -brand-name-firefox-focus }
 firefox-products-your-dedicated-privacy = Shfletues me privatësi enkas për ju, me mbrojtje të automatizuar nga gjurmimet dhe bllokim reklamash.
+firefox-products-get-focus = Merrni { -brand-name-firefox-focus }
 
 ## Monitor
 
