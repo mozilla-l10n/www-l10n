@@ -16,6 +16,8 @@ footer-refresh-youtube = YouTube
 footer-refresh-company = Shoqëri
 footer-refresh-press-center = Qendra e Shtypit
 footer-refresh-careers = Punësime
+# Our "merch" store is an online store which sells Mozilla branded stuff. (Merch is short for merchandise).
+footer-refresh-store = Shitore Artikujsh
 footer-refresh-contact = Kontakte
 footer-refresh-support = Asistencë
 footer-refresh-product-help = Ndihmë mbi Produkte
@@ -27,6 +29,7 @@ footer-refresh-developer-edition = { -brand-name-developer-edition }
 footer-refresh-enterprise = { -brand-name-enterprise }
 footer-refresh-tools = Mjete
 footer-refresh-donate = Dhuroni
+footer-refresh-donate-not-for-profit = Dhuroni për entin jofitimprurës <a { $mofo_link }>{ -brand-name-mozilla-foundation }</a>.
 footer-refresh-portions-of-this-content = Pjesë të kësaj lënde janë nën të drejta kopjimi ©1998–{ $current_year } nga kontribues individualë te mozilla.org. Lëndë që mund të përdoret sipas një <a rel="license" { $href }>licence { -brand-name-creative-commons }</a>.
 footer-refresh-websites-privacy-notice = Shënim Privatësie Sajti
 footer-refresh-websites-cookies = “Cookies”

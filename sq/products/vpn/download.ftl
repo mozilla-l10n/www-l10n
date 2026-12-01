@@ -15,6 +15,7 @@ vpn-download-not-available-in-country = Na ndjeni, { -brand-name-mozilla-vpn } s
 vpn-download-for-windows-v2 = VPN për { -brand-name-windows }
 # Obsolete string (expires: 2026-07-20)
 vpn-download-for-windows-requirements = { -brand-name-windows } 10/11 (vetëm për 64-bit)
+vpn-download-for-windows-requirements-v2 = { -brand-name-windows } 10/11
 vpn-download-for-windows-long = Shkarkoni { -brand-name-mozilla-vpn } për { -brand-name-windows }
 vpn-download-for-firefox-extension = Instaloni zgjerimin { -brand-name-firefox }
 vpn-download-for-mac = VPN për { -brand-name-mac-short }
@@ -45,3 +46,5 @@ vpn-download-install-via-flathub = Instalojeni përmes Flathub
 vpn-download-install-via-apt = Instalojeni përmes APT
 vpn-download-flathub = Flathub
 vpn-download-apt = APT
+vpn-download-windows = 64-bit
+vpn-download-windows-arm = ARM

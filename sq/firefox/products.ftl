@@ -65,10 +65,31 @@ firefox-products-download-thunderbird = Shkarkoni { -brand-name-thunderbird }-in
 
 firefox-products-0din = { -brand-name-0din }
 firefox-products-0din-desc = Lidhni sistemet tuaja IA me një bashkësi mbarëbotërore ekspertësh sigurie që zbulojnë dhe ndihmojnë të ndreqen herët cenueshmëri GenAI.
+firefox-products-0din-desc-v2 = Gjeni dhe ndreqni cenueshmëri IA para se të mbërrijnë në produkt, të ndihmuar nga një bashkësi mbarëbotërore kërkuesish sigurie dhe nga prurja më e madhe e shfrytëzimeve të cenimeve me prejardhje të verifikuar.
+firefox-products-test-your-ai = Testoni agjentët tuaj IA
 firefox-products-learn-more-about-0din = Mësoni më tepër mbi { -brand-name-0din }-in
 
 ## Tabstack
 
 firefox-products-tabstack = { -brand-name-tabstack }
 firefox-products-tabstack-desc = Lidhini aplikacionet tuaja në web me automatizim të qëndrueshëm dhe shndërrojini faqet web në përfundime të qëruara, të strukturuara.
+firefox-products-start-automating-the-web = Automatizoni web-in
 firefox-products-learn-more-about-tabstack = Mësoni më tepër mbi { -brand-name-tabstack }
+
+## Otari
+
+firefox-products-otari = { -brand-name-otari }
+firefox-products-otari-desc = { -brand-name-otari } eliminon ndërlikimin nga administrimi i disa shërbimeve IA njëherësh, duke njësuar pas një pikëmbarimi të vetëm API rrugëzimin, sigurinë, akordimin e buxheteve, “failover” dhe auditimin.
+firefox-products-own-your-ai-stack = Jini zot i IA-së tuaj
+firefox-products-learn-more-about-otari = Mësoni më tepër rreth { -brand-name-otari }
+
+## Mozilla Ads
+
+firefox-products-mozilla-ads = { -brand-name-mozilla-ads }
+firefox-products-extend-your-reach = Zgjeroni publikun tuaj
+firefox-products-learn-more-about-mozilla-ads = Mësoni më tepër rreth { -brand-name-mozilla-ads }
+
+## Firefox for Enterprise
+
+firefox-products-firefox-enterprise = { -brand-name-firefox-enterprise }
+firefox-products-learn-more-about-firefox-enterprise = Mësoni më tepër rreth { -brand-name-firefox-enterprise }

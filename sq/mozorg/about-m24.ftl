@@ -12,6 +12,7 @@ m24-about-page-desc = { -brand-name-mozilla } bën shfletues, aplikacione, kod d
 
 ## Intro
 
+m24-about-guard-the-internet = Ruani Internetin e Hapët
 # Obsolete string (expires 2026-09-11)
 m24-about-reclaim-the-internet = Kërkoni me ne rikthimin e internetit në duar tuaja
 m24-about-mozilla-is-working = { -brand-name-mozilla } po punon për ta rikthyer kontrollin e internetit në duar e njerëzve që e përdorin.
@@ -22,6 +23,10 @@ m24-about-together-we-can = Tok, mund ta mbajmë internetin të kollajtë, të p
 m24-about-read-our-manifesto = Lexoni manifestin tonë
 # Used as an accessible text alternative for an image
 m24-about-a-group-of = Një grup mendimtarësh ulur në një rreth përdhe duke shkëmbyer ide.
+m24-about-advocate = Mbroni
+m24-about-research = Kërkim
+m24-about-build = Montim
+m24-about-fund = Financim
 
 ## News
 
