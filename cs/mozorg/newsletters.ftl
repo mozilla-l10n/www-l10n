@@ -190,7 +190,7 @@ newsletters-a-monthly-newsletter-ambassadors = Měsíčník o tom, jak se zapoji
 # Name for the newsletter in Newsletter subscription page
 newsletters-aurora = { -brand-name-aurora }
 # Name for the newsletter in Newsletter subscription page
-newsletters-beta-news = Novinky o betaverzích
+newsletters-beta-news = Novinky o { -brand-name-beta }
 # Description for the newsletter in Newsletter subscription page (Beta News)
 newsletters-read-about-the-latest-features = Přečtěte si o posledních novinkách pro { -brand-name-firefox(case: "acc") } na počítači a mobilu dříve, než budou součástí finálního vydání.
 # Name for the newsletter in Newsletter subscription page

@@ -39,8 +39,8 @@ footer-youtube = { -brand-name-youtube }
 footer-linkedin = { -brand-name-linkedin }
 footer-tiktok = { -brand-name-tiktok }
 footer-spotify = { -brand-name-spotify }
-footer-follow-mozilla = Sledujte @Mozilla
-footer-follow-firefox = Sledujte @Firefox
+footer-follow-mozilla = Sledujte @{ -brand-name-mozilla }
+footer-follow-firefox = Sledujte @{ -brand-name-firefox }
 footer-about-this-site = O těchto stránkách
 footer-advertise = Inzerujte s { -brand-name-mozilla(case: "ins") }
 # Obsolete string (expires 2026-08-01)
