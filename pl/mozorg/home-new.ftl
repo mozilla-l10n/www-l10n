@@ -8,12 +8,14 @@
 home-internet-for-people-not-profit = Internet dla ludzi, nie dla zysku
 home-did-you-know-mozilla-the-maker = Czy wiesz, że { -brand-name-mozilla }, która stworzyła { -brand-name-firefox(case: "acc") }, stara się zapewnić, by Internet pozostał otwarty, publiczny i dostępny dla wszystkich?.
 home-were-not-normal = Nie jesteśmy zwykłą firmą technologiczną. Rzeczy, które tworzymy, stawiają ludzi i ich prywatność ponad zyski. Istniejemy, aby uczynić internet zdrowszym, szczęśliwszym miejscem dla każdego.
+home-mitchell-baker-v2 = Mitchell Baker, przewodnicząca zarządu { -brand-name-mozilla-foundation }
 home-product-firefox-browsing = Prywatne i bezpieczne przeglądanie
 home-cta-get-firefox = Pobierz { -brand-name-firefox(case: "acc") }
 home-product-relay-hide-your = Ukryj swój numer telefonu i adres e-mail przed spamerami
 home-cta-get-relay = Wypróbuj { -brand-name-relay }
 home-product-vpn-trust = VPN, któremu możesz zaufać
 home-cta-get-vpn = Wypróbuj { -brand-name-mozilla-vpn }
+home-cta-get-monitor = Wypróbuj { -brand-name-monitor }
 # Politico is a brand name for a news organization
 home-politico-cite = Politico
 home-join-us-in-shaping = Dołącz do nas i pomóż nam kształtować godną zaufania sztuczną inteligencję
