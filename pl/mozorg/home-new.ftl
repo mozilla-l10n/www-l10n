@@ -28,9 +28,12 @@ home-so-what-is-mozilla = Czym zatem jest { -brand-name-mozilla }?
 home-at-its-core-v2 = W swojej istocie { -brand-name-mozilla } to organizacja aktywistów kierowana przez { -brand-name-mozilla-foundation }, która zmienia świat poprzez różnorodne przedsięwzięcia, w tym { -brand-name-mozilla-corporation }, MZLA, <a { $ventures }>{ -brand-name-mozilla-ventures }</a> i <a { $mozai }>{ -brand-name-mozilla-ai-v2 }</a>. Czym się wyróżniamy? Ponieważ działamy w oparciu o misję, mamy swobodę podejmowania wszystkich decyzji w oparciu o to, co jest najlepsze dla internetu i dla wszystkich użytkowników sieci, a nie o żądania akcjonariuszy – a tych w rzeczywistości nie mamy.
 home-learn-about-mofo = Poznaj { -brand-name-mozilla-foundation }
 home-join-the-fight = Dołącz do walki o zdrowy Internet.
+home-your-voice-your-code = Twój głos. Twój kod. Twoje pomysły. Istnieją tysiące sposobów, na jakie możesz wesprzeć { -brand-name-mozilla(case: "acc") }.
 home-that-one-time = Pewnego razu udostępniliśmy nasz kod źródłowy…
 home-the-mozilla-project = Projekt { -brand-name-mozilla } został założony w San Francisco w 1998 roku, kiedy przeglądarka { -brand-name-netscape } podjęła radykalną decyzję o udostępnieniu kodu programu, aby każdy mógł go rozwijać i udoskonalać. W tym czasie jedna firma miała wirtualny monopol na to, jak ludzie doświadczają Internetu.
 home-eventually-the-open = Z czasem projekt open source { -brand-name-mozilla } przekształcił się w niezwykle popularną pierwszą wersję { -brand-name-firefox(case: "gen") }.
 home-today-mozilla-continues = Obecnie { -brand-name-mozilla } kontynuuje swoje działania na rzecz lepszego Internetu, skupiając miliony aktywnych członków społeczności na całym świecie, opowiadających się za etyczną technologią, godną zaufania sztuczną inteligencją i tworzących produkty stawiające na pierwszym miejscu prywatność, które dają ludziom większą władzę.
 home-learn-more-about-mozilla = Dowiedz się więcej o { -brand-name-mozilla(case: "loc") }
+# VPN Feature
+home-featured-product = Wyróżniony produkt
 home-mofo-donate-to-mofo-today = Przekaż darowiznę na rzecz { -brand-name-mozilla-foundation(case: "gen") } już dziś, aby zagwarantować, że internet pozostanie otwarty i dostępny dla wszystkich.
