@@ -22,6 +22,8 @@ m24-home-learn-about-us = מידע נוסף אודותינו
 
 m24-home-firefox = { -brand-name-firefox }
 m24-home-thunderbird = { -brand-name-thunderbird }
+m24-home-firefox-enterprise = { -brand-name-firefox-enterprise }
+m24-home-firefox-enterprise-desc = הגנה וניהול זרימת הנתונים של הארגון שלך ישירות בדפדפן.
 m24-home-mozilla-vpn = { -brand-name-mozilla-vpn }
 m24-home-mozilla-monitor = { -brand-name-mozilla-monitor }
 m24-home-firefox-relay = { -brand-name-firefox-relay }
