@@ -29,6 +29,7 @@ m24-home-firefox = { -brand-name-firefox }
 m24-home-get-the-gold = Hız, gizlilik ve kontrolden ödün vermeden internette gezinmenin keyfini sürün.
 m24-home-thunderbird = { -brand-name-thunderbird }
 m24-home-go-chaosfree-with = E-postalarınızı, takvimlerinizi ve kişilerinizi tek bir uygulamada toplayarak hayatınızı kolaylaştırın.
+m24-home-firefox-enterprise = { -brand-name-firefox-enterprise }
 m24-home-mozilla-vpn = { -brand-name-mozilla-vpn }
 m24-home-keep-your-location = Konumunuzu ve çevrimiçi maceralarınızı gizli tutun, istediğiniz yerden video izleyin.
 m24-home-mozilla-monitor = { -brand-name-mozilla-monitor }
