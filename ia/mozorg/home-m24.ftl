@@ -29,6 +29,7 @@ m24-home-firefox = { -brand-name-firefox }
 m24-home-get-the-gold = Obtene le standard auree pro navigar con velocitate, confidentialitate e controlo.
 m24-home-thunderbird = { -brand-name-thunderbird }
 m24-home-go-chaosfree-with = Simplifica tu vita con un app pro tote tu emails, agendas e contactos.
+m24-home-firefox-enterprise = { -brand-name-firefox-enterprise }
 m24-home-mozilla-vpn = { -brand-name-mozilla-vpn }
 m24-home-keep-your-location = Mantene private tu position e tu aventuras online, diffunde como un local, ubique.
 m24-home-mozilla-monitor = { -brand-name-mozilla-monitor }
