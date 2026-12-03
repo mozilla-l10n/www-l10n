@@ -30,6 +30,7 @@ m24-home-get-the-gold = Verkrijg de gouden standaard voor surfen met snelheid, p
 m24-home-thunderbird = { -brand-name-thunderbird }
 m24-home-go-chaosfree-with = Vereenvoudig uw leven met één app voor al uw e-mail, agenda’s en contacten.
 m24-home-firefox-enterprise = { -brand-name-firefox-enterprise }
+m24-home-firefox-enterprise-desc = Bescherm en beheer de gegevensstromen van uw organisatie rechtstreeks in de browser.
 m24-home-mozilla-vpn = { -brand-name-mozilla-vpn }
 m24-home-keep-your-location = Houd uw locatie en online avonturen privé – stream als een local, overal.
 m24-home-mozilla-monitor = { -brand-name-mozilla-monitor }
