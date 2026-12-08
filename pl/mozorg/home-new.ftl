@@ -9,6 +9,7 @@ home-internet-for-people-not-profit = Internet dla ludzi, nie dla zysku
 home-did-you-know-mozilla-the-maker = Czy wiesz, że { -brand-name-mozilla }, która stworzyła { -brand-name-firefox(case: "acc") }, stara się zapewnić, by Internet pozostał otwarty, publiczny i dostępny dla wszystkich?.
 home-were-not-normal = Nie jesteśmy zwykłą firmą technologiczną. Rzeczy, które tworzymy, stawiają ludzi i ich prywatność ponad zyski. Istniejemy, aby uczynić internet zdrowszym, szczęśliwszym miejscem dla każdego.
 home-mitchell-baker-v2 = Mitchell Baker, przewodnicząca zarządu { -brand-name-mozilla-foundation }
+home-mozilla-makes-privacy = { -brand-name-mozilla } tworzy produkty, które szanują prywatność
 home-product-firefox-browsing = Prywatne i bezpieczne przeglądanie
 home-cta-get-firefox = Pobierz { -brand-name-firefox(case: "acc") }
 home-product-relay-hide-your = Ukryj swój numer telefonu i adres e-mail przed spamerami
@@ -36,4 +37,6 @@ home-today-mozilla-continues = Obecnie { -brand-name-mozilla } kontynuuje swoje 
 home-learn-more-about-mozilla = Dowiedz się więcej o { -brand-name-mozilla(case: "loc") }
 # VPN Feature
 home-featured-product = Wyróżniony produkt
+# HTML for visual formatting. "Blur" here is used as a metaphor for hiding or obscuring something.
+home-feature-blur-your-location = Ukryj swoją lokalizację i aktywność dzięki <span>{ -brand-name-mozilla-vpn }</span>
 home-mofo-donate-to-mofo-today = Przekaż darowiznę na rzecz { -brand-name-mozilla-foundation(case: "gen") } już dziś, aby zagwarantować, że internet pozostanie otwarty i dostępny dla wszystkich.
