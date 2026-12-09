@@ -30,6 +30,7 @@ home-at-its-core-v2 = W swojej istocie { -brand-name-mozilla } to organizacja ak
 home-learn-about-mofo = Poznaj { -brand-name-mozilla-foundation }
 home-join-the-fight = Dołącz do walki o zdrowy Internet.
 home-your-voice-your-code = Twój głos. Twój kod. Twoje pomysły. Istnieją tysiące sposobów, na jakie możesz wesprzeć { -brand-name-mozilla(case: "acc") }.
+home-volunteer-with-mozilla = Zaangażuj się jako wolontariusz w { -brand-name-mozilla(case: "loc") }
 home-that-one-time = Pewnego razu udostępniliśmy nasz kod źródłowy…
 home-the-mozilla-project = Projekt { -brand-name-mozilla } został założony w San Francisco w 1998 roku, kiedy przeglądarka { -brand-name-netscape } podjęła radykalną decyzję o udostępnieniu kodu programu, aby każdy mógł go rozwijać i udoskonalać. W tym czasie jedna firma miała wirtualny monopol na to, jak ludzie doświadczają Internetu.
 home-eventually-the-open = Z czasem projekt open source { -brand-name-mozilla } przekształcił się w niezwykle popularną pierwszą wersję { -brand-name-firefox(case: "gen") }.

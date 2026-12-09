@@ -63,6 +63,7 @@ firefox-products-download-thunderbird = Pobierz { -brand-name-thunderbird(case: 
 
 ## 0DIN
 
+firefox-products-0din = { -brand-name-0din }
 firefox-products-0din-desc-v2 = Wykrywaj i usuwaj luki w systemach AI, zanim trafią one do środowiska produkcyjnego, korzystając ze wsparcia globalnej społeczności badaczy bezpieczeństwa i największego dostępnego źródła danych o exploitach.
 
 ## Tabstack
