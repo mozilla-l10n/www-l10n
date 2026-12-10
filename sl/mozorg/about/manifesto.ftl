@@ -61,6 +61,7 @@ manifesto-details-build-and-deliver = izdelovali in ponujali kvalitetne izdelke,
 manifesto-details-use-the-mozilla = uporabljali sredstva { -brand-name-mozilla(sklon: "rodilnik") } (intelektualno lastnino, kot so avtorske pravice in blagovne znamke, infrastrukturo, sklade in ugled), tako da internet ostane dalje odprta platforma,
 manifesto-details-promote-models = podpirali modele, ki bodo ustvarjali ekonomsko vrednost iz projektov javne koristi in
 manifesto-details-promote-the-mozilla = spodbujali načela Manifesta { -brand-name-mozilla(sklon: "rodilnik") } v javnih razpravah in v okviru industrije, ki se ukvarja z internetom.
+manifesto-mozillas-pledge = Zaveza { -brand-name-mozilla(sklon: "rodilnik") }
 manifesto-we-need-you = Za uresničitev manifesta potrebujemo tudi vas
 manifesto-an-internet-with-these-v2 = Internet s takšnimi lastnostmi ne bo zaživel sam. Posamezniki in organizacije morajo ta prizadevanja vključiti v tehnologijo interneta in v človekovo izkušnjo z internetom. Manifest { -brand-name-mozilla(sklon: "rodilnik") } in dopolnilo Manifesta predstavljata zavezanost { -brand-name-mozilla(sklon: "rodilnik") } k napredku teh prizadevanj. { -brand-name-mozilla } sodeluje z ljudmi in organizacijami, ki želijo iz internet napraviti boljši prostor za vsakogar.
 manifesto-our-commitments = Naše zaveze
