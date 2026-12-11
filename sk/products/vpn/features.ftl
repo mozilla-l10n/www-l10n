@@ -17,7 +17,6 @@ vpn-features-more-than =
     { $servers ->
         [one] Viac ako { $servers } server vo viac ako { $countries } krajinách
         [few] Viac ako { $servers } serverov vo viac ako { $countries } krajinách
-        [many] Viac ako { $servers } serverov vo viac ako { $countries } krajinách
        *[other] Viac ako { $servers } serverov vo viac ako { $countries } krajinách
     }
 vpn-features-see-our-list = Pozrite si náš zoznam serverov
@@ -27,7 +26,6 @@ vpn-features-connect-up-to =
     { $devices ->
         [one] Pripojenie { $devices } zariadenia
         [few] Pripojenie až { $devices } zariadení
-        [many] Pripojenie až { $devices } zariadení
        *[other] Pripojenie až { $devices } zariadení
     }
 vpn-features-supported-platforms = Podporované sú operačné systémy Windows, macOS, Android, iOS a Linux.

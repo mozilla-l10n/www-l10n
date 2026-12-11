@@ -17,7 +17,6 @@ vpn-pricing-connect-up-to =
     { $devices ->
         [one] Pripojenie { $devices } zariadenia
         [few] Pripojenie až { $devices } zariadení
-        [many] Pripojenie až { $devices } zariadení
        *[other] Pripojenie až { $devices } zariadení
     }
 # Variables:
@@ -26,7 +25,6 @@ vpn-pricing-connect-up-to-platforms =
     { $devices ->
         [one] Pripojenie { $devices } zariadenia so systémom Android, iOS, Windows, macOS alebo Linux
         [few] Pripojenie { $devices } zariadení so systémom Android, iOS, Windows, macOS alebo Linux
-        [many] Pripojenie { $devices } zariadení so systémom Android, iOS, Windows, macOS alebo Linux
        *[other] Pripojenie { $devices } zariadení so systémom Android, iOS, Windows, macOS alebo Linux
     }
 # Variables:
@@ -36,7 +34,6 @@ vpn-pricing-access =
     { $servers ->
         [one] Prístup k { $servers } serveru vo viac ako { $countries } krajinách
         [few] Prístup k { $servers } serverom vo viac ako { $countries } krajinách
-        [many] Prístup k { $servers } serverom vo viac ako { $countries } krajinách
        *[other] Prístup k { $servers } serverom vo viac ako { $countries } krajinách
     }
 vpn-pricing-money-back = 30-dňová záruka vrátenia peňazí (len pre nových zákazníkov)

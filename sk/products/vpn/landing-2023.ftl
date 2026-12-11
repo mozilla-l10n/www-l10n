@@ -30,7 +30,6 @@ vpn-landing-connect-up-to-devices =
     { $devices ->
         [one] Pripojenie { $devices } zariadenia
         [few] Pripojenie až { $devices } zariadení
-        [many] Pripojenie až { $devices } zariadení
        *[other] Pripojenie až { $devices } zariadení
     }
 # Variables:
@@ -40,7 +39,6 @@ vpn-landing-more-than-servers-in-countries =
     { $servers ->
         [one] Viac ako { $servers } server vo viac ako { $countries } krajinách
         [few] Viac ako { $servers } servery vo viac ako { $countries } krajinách
-        [many] Viac ako { $servers } serverov vo viac ako { $countries } krajinách
        *[other] Viac ako { $servers } serverov vo viac ako { $countries } krajinách
     }
 vpn-landing-fast-network-speeds-even-while = Vysoká rýchlosť siete aj pri hraní hier
