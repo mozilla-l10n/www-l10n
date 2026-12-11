@@ -6,7 +6,6 @@
 
 reporting-community-participation = Directives relatives à la participation communautaire - Comment effectuer un signalement
 reporting-how-to-report-violations = Comment signaler les violations des Directives relatives à la participation communautaire
-reporting-this-document-provides = Ce document fournit des informations de haut niveau pour comprendre et signaler les violations des Directives relatives à la participation communautaire de { -brand-name-mozilla }.
 reporting-from-the-community-participation = À partir des <a href="{ $cpg }">Directives relatives à la participation communautaire</a> :
 reporting-the-heart-of-mozilla-is = Les personnes sont au cœur de { -brand-name-mozilla }. Elles sont notre priorité et nous faisons de notre mieux pour reconnaître, apprécier et respecter la diversité de nos contributeurs et contributrices dans le monde. Le projet { -brand-name-mozilla } accueille les contributions de toutes celles et ceux qui partagent nos objectifs et souhaitent s’impliquer d’une façon saine et constructive dans notre communauté. Pour cette raison, nous avons adopté le présent code de conduite et nous demandons à tous les participants d’accepter et d’adhérer aux Directives relatives à la participation communautaire, afin de pouvoir créer une expérience communautaire sûre et positive pour tous.
 reporting-this-document-is-intended = Ce document est conçu comme une interface avec les documents existants, les processus et les personnes en charge de vérifier que les communautés { -brand-name-mozilla } sont saines et inclusives pour tous.
@@ -16,14 +15,12 @@ reporting-how-to-give-a-report = Comment effectuer un signalement
 reporting-if-you-believe-someone = Si vous pensez que quelqu’un peut craindre pour son intégrité physique, appelez votre numéro d’urgence local.
 reporting-if-you-have-a-report-by = Si vous disposez d’un signalement <strong>par <em>et</em> sur</strong> un contributeur (par exemple, le signalement est effectué <strong>par</strong> un contributeur <strong>au sujet d’</strong>un autre contributeur), vous devez effectuer votre signalement à la <a href="{ $community_hotline }">ligne d’assistance téléphonique des Directives relatives à la participation communautaire</a>.
 reporting-if-you-have-a-report-by-email = Si vous disposez d’un signalement <strong>par <em>et</em> sur</strong> un contributeur (par exemple, le signalement est effectué <strong>par</strong> un contributeur <strong>au sujet d’</strong>un autre contributeur), vous devez effectuer votre signalement via <a href="{ $mailto_report }">cpg-report@mozilla.com</a>.
-reporting-if-you-have-a-report-about-employee = Si vous souhaitez effectuer un signalement concernant <strong>un·e employé·e</strong>, vous devez entrer en contact avec <a href="{ $employee_hotline }">la ligne d’assistance téléphonique des employés de { -brand-name-mozilla }</a>. Pour effectuer un signalement en tant qu’employé·e, veuillez consulter les politiques et procédures internes de { -brand-name-mozilla } pour connaître les options disponibles.
 reporting-put-another-way = Autrement dit…
 reporting-by = Par
 reporting-employee = Employé
 reporting-contributor = Contributeur
 reporting-about = À propos
 reporting-employee-hotline = Ligne d’assistance téléphonique pour les employés
-reporting-internal-policies = Consultez les politiques et procédures internes de { -brand-name-mozilla }
 reporting-contractor = Sous-traitant
 reporting-vendor = Fournisseur
 reporting-if-someone-reports-to = Si quelqu’un vous fait part d’un signalement…
