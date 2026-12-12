@@ -5,7 +5,7 @@
 
 ### URL: https://www-dev.allizom.org/privacy/websites/data-preferences/
 
-data-preferences-page-title = Pārvaldiet savas pirmās puses datu vākšanas preferences
+data-preferences-page-title = Pārvaldi savas pirmās puses datu vākšanas izvēles
 data-preferences-page-desc = Jūsu privātums ir ļoti svarīgs uzņēmumam { -brand-name-mozilla }. Šajā lapā varēsiet pārvaldīt savas pirmās puses datu vākšanas preferences mozilla.org vietnēm, izmantojot { -brand-name-glean }.
 data-preferences-notification-opt-out = Jūs esat atteicies no pirmās puses datu vākšanas.
 data-preferences-notification-opt-in = Jūs esat piekritis pirmās puses datu vākšanai.
