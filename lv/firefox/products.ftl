@@ -64,7 +64,7 @@ firefox-products-download-thunderbird = Lejupielādēt { -brand-name-thunderbird
 ## 0DIN
 
 firefox-products-0din = { -brand-name-0din }
-firefox-products-0din-desc = Savienojiet savas mākslīgā intelekta sistēmas ar globālu drošības ekspertu kopienu, kas atklāj un palīdz laikus novērst GenAI ievainojamības.
+firefox-products-0din-desc = Savieno savas MI sistēmas ar vispasaules drošības lietpratēju kopienu, kas atklāj un palīdz laikus novērst GenAI ievainojamības!
 firefox-products-0din-desc-v2 = Atrodi un novērs MI ievainojamības, pirms tās nonāk produkcijā, ko nodrošina vispasaules drošības pētnieku kopienas un lielākās pieejamās atvasināto ekspluatējumu barotnes!
 firefox-products-test-your-ai = Pārbaudi savus mākslīgā intelekta aģentus
 firefox-products-learn-more-about-0din = Uzziniet vairāk par { -brand-name-0din }

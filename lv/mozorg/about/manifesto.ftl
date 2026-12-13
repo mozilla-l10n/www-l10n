@@ -86,7 +86,7 @@ manifesto-we-build-open-source = Mēs <a { $mozai_link }>veidojam atvērtā pirm
 manifesto-we-invest-in = Mēs <a { $mozvc_link }>investējam atbildīgos tehnoloģiju jaunuzņēmumos</a>.
 # Variables:
 #   $mdc_link (url) - link to https://mozilladatacollective.com/
-manifesto-we-run-a-global = Mēs <a { $mdc_link }>vadām globālu kopienu</a> godīgai datu apmaiņai.
+manifesto-we-run-a-global = Mēs <a { $mdc_link }>vadām vispasaules kopienu</a> godīgai datu apmaiņai.
 # Variables:
 #   $festival_link (url) - link to https://www.mozillafoundation.org/festival/
 manifesto-we-host-a-yearly = Mēs <a { $festival_link }>rīkojam ikgadēju vispasaules salidojumu</a> cilvēkiem, kas veido jebko, lai virzītu uz priekšu manifestu.
