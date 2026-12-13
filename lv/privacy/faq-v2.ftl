@@ -44,7 +44,7 @@ privacy-faq-v2-mozilla-pre-release = { -brand-name-mozilla } pirmsizlaides { -br
 privacy-faq-v2-but-why-do-you = Bet kāpēc jūs vispār vācat datus?
 # Variables:
 #   $privacy (url) - link to https://support.mozilla.org/kb/ohttp-explained
-privacy-faq-v2-if-we-dont-know = Ja mēs nezinām, kā darbojas pārlūkprogramma vai kuras funkcijas cilvēki izmanto, mēs nevaram to uzlabot un nodrošināt jums vēlamo lielisko produktu. Esam ieguldījuši datu vākšanas un analīzes rīku izveidē, kas ļauj mums pieņemt gudrus lēmumus par mūsu produktu, vienlaikus respektējot cilvēku privātumu. Varat lasīt vairāk par dažām mūsu izmantotajām privātuma aizsardzības tehnoloģijām, piemēram, <a { $attrs }>OHTTP</a>.
+privacy-faq-v2-if-we-dont-know = Ja mēs nezinām, kā darbojas pārlūks vai kādas iespējas cilvēki izmanto, mēs nevaram to uzlabot un nodrošināt lielisko produktu, ko vēlies. Esam ieguldījuši datu vākšanas un izvērtēšanas rīku izveidē, kas ļauj mums pieņemt gudrus lēmumus par mūsu produktu, vienlaikus cienot cilvēku privātumu. Par dažām no privātumu saglabājošām tehnoloģijām, kuras izmantojam, var lasīt vairāk, piemēram, <a { $attrs }>OHTTP</a>.
 privacy-faq-v2-data-collection-bugs-me = Datu vākšana mani joprojām kaitina. Vai varu to izslēgt?
 # Variables:
 #   $privacy (url) - link to https://support.mozilla.org/kb/firefox-options-preferences-and-settings
