@@ -30,6 +30,7 @@ m24-home-get-the-gold = Αποκτήστε τη βέλτιστη επιλογή 
 m24-home-thunderbird = { -brand-name-thunderbird }
 m24-home-go-chaosfree-with = Απλοποιήστε τη ζωή σας με μία εφαρμογή για όλα τα email, τα ημερολόγια και τις επαφές σας.
 m24-home-firefox-enterprise = { -brand-name-firefox-enterprise }
+m24-home-firefox-enterprise-desc = Προστατέψτε και διαχειριστείτε τις ροές δεδομένων του οργανισμού σας απευθείας στο πρόγραμμα περιήγησης.
 m24-home-mozilla-vpn = { -brand-name-mozilla-vpn }
 m24-home-keep-your-location = Διατηρήστε την τοποθεσία σας και τις διαδικτυακές σας περιπέτειες ιδιωτικές· κάντε streaming σαν να ήσασταν ντόπιοι, οπουδήποτε.
 m24-home-mozilla-monitor = { -brand-name-mozilla-monitor }
