@@ -5,9 +5,13 @@
 
 ### URL: https://www-dev.allizom.org/firefox/all/
 
+# HTML page title. Replace "English (US)" with your local language.
+firefox-all-download-the-firefox-v2 = Pellgargit { -brand-name-firefox } e saozneg (SUA) hag ouzhpenn 90 yezh all
 firefox-all-choose-browser = Dibabit ur merdeer evit kenderc’hel
+firefox-all-choose-platform = Dibabit ur savenn evit kenderc’hel
 firefox-all-choose-language = Dibabit ur yezh evit kenderc’hel
 firefox-all-change-browser = Dibab ur produ all
+firefox-all-change-platform = Dibabit ur savenn disheñvel
 firefox-all-change-language = Dibab ur yezh all
 # Used as an accessible label for a help button. The text is replaced with a "?" icon.
 firefox-all-get-help = Kaout skoazell
@@ -48,3 +52,4 @@ firefox-all-product-firefox-android-beta = { -brand-name-firefox } { -brand-name
 firefox-all-product-firefox-android-nightly = { -brand-name-firefox } { -brand-name-android } { -brand-name-nightly }
 firefox-all-product-firefox-ios = { -brand-name-firefox } { -brand-name-ios }
 firefox-all-product-firefox-ios-testflight = { -brand-name-firefox } iOS TestFlight
+firefox-all-download-esr-115 = Pellgargañ an ESR 115
