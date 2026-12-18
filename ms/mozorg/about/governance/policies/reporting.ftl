@@ -6,7 +6,6 @@
 
 reporting-community-participation = Garis Panduan Penyertaan Komuniti - Cara Membuat Laporan
 reporting-how-to-report-violations = Bagaimana untuk Melapor Perlanggaran Garis Panduan Penyertaan Komuniti
-reporting-this-document-provides = Dokumen ini memberikan maklumat peringkat atas, untuk memahami laporan perlanggaran Garis Panduan Penyertaan Komuniti { -brand-name-mozilla }.
 reporting-from-the-community-participation = Dipetik daripada <a href="{ $cpg }">Garis Panduan Penyertaan Komuniti</a>:
 reporting-the-heart-of-mozilla-is = Nadi utama { -brand-name-mozilla } adalah manusia. Kami mengutamakan manusia dan melakukan yang terbaik untuk mengenali, menghargai dan menghormati kepelbagaian penyumbang global kami. Projek { -brand-name-mozilla } mengalu-alukan sumbangan daripada semua orang yang berkongsi matlamat kami dan ingin menyumbang secara sihat dan membina di dalam komuniti ini. Oleh yang demikian, kami menggunakan tatacara ini dan menghendaki semua pihak yang terlibat untuk bersetuju dan mematuhi Garis Panduan Penyertaan Komuniti ini untuk membantu kami mewujudkan pengalaman komuniti yang selamat dan positif untuk semua.
 reporting-this-document-is-intended = Dokumen ini dimaksudkan sebagai penghubung kepada dokumen, proses, dan mereka yang sedia ada dan yang bertanggungjawab untuk memastikan komuniti { -brand-name-mozilla } sihat, dan inklusif untuk semua.
@@ -16,14 +15,12 @@ reporting-how-to-give-a-report = Bagaimana Membuat Laporan
 reporting-if-you-believe-someone = Sekiranya anda percaya seseorang berada dalam bahaya, hubungi nombor kecemasan tempat anda.
 reporting-if-you-have-a-report-by = Jika anda mempunyai laporan <strong>oleh <em>dan</em> mengenai</strong> seorang penyumbang (contohnya, laporan dibuat <strong>oleh</strong> seorang penyumbang <strong>berkenaan</strong> penyumbang yang lain), maka anda patut membuat laporan kepada <a href="{ $community_hotline }"> talian Garis Panduan Penyertaan Komuniti</a>.
 reporting-if-you-have-a-report-by-email = Jika anda mempunyai laporan <strong> oleh <em>dan</em> mengenai</strong> seorang penyumbang (contohnya, laporan dibuat <strong>oleh</strong> seorang penyumbang <strong>berkenaan</strong> penyumbang yang lain), maka anda patut membuat laporan kepada <a href="{ $mailto_report }">cpg-report@mozilla.com</a>.
-reporting-if-you-have-a-report-about-employee = Jika anda mempunyai laporan mengenai <strong>kakitangan</strong>, jadi anda perlu melaporkan di <a href="{ $employee_hotline }">talian Kakitangan { -brand-name-mozilla }</a>. Jika anda seorang kakitangan dan perlu membuat laporan, sila rujuk dasar dan prosedur dalaman { -brand-name-mozilla } untuk memahami pilihan laporan yang ada untuk anda.
 reporting-put-another-way = Dalam kata lain…
 reporting-by = Oleh
 reporting-employee = Kakitangan
 reporting-contributor = Penyumbang
 reporting-about = Tentang
 reporting-employee-hotline = Talian Kakitangan
-reporting-internal-policies = Rujuk kepada dasar dan prosedur dalaman { -brand-name-mozilla }.
 reporting-contractor = Kontraktor
 reporting-vendor = Pembekal
 reporting-if-someone-reports-to = Sekiranya seseorang melaporkan kepada anda…

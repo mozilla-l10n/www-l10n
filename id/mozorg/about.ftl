@@ -34,7 +34,6 @@ about-a-global-view = Pandangan Global
 about-with-offices-all-over-the = Dengan <a href="{ $url }">kantor di seluruh dunia</a>, kami mempertimbangkan internet dari berbagai budaya dan konteks.
 about-san-francisco = San Fransisco
 about-talking-tech-issues-irl = Diskusi Masalah Teknologi dalam Kehidupan Sehari-Hari
-about-in-mozillas-multi-award-winning = Dalam podcast { -brand-name-mozilla } yang meraih banyak penghargaan, pembawa acara Bridget Todd berdiskusi dengan para tokoh yang berperan dalam membentuk masa depan internet dan kecerdasan buatan (AI).
 
 # The number inside the strong tag will be big, bold, and on its own line. Remove the strong tag if you need to put the number in the middle of the phrase.
 about-2000-non-employee-guests-welcomed = <strong>2000</strong> tamu nonkaryawan disambut setiap tahun
