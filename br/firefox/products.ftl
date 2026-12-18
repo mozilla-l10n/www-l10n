@@ -17,3 +17,7 @@ firefox-products-relay = { -brand-name-firefox-relay }
 ## VPN
 
 firefox-products-get-mozilla-vpn = Tapout { -brand-name-mozilla-vpn }
+
+## Thunderbird
+
+firefox-products-download-thunderbird = Pellgargañ { -brand-name-thunderbird }

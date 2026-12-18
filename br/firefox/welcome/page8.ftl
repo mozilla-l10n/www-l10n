@@ -5,4 +5,6 @@
 
 ### URL: https://www-dev.allizom.org/firefox/welcome/8/
 
+welcome-page8-facebook-container = { -brand-name-facebook-container }
+welcome-page8-add-facebook-container = Ouzhpennañ { -brand-name-facebook-container }
 welcome-page8-why-am-i = Perak e welan an dra-mañ?

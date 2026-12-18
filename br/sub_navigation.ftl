@@ -4,4 +4,5 @@
 
 sub-navigation-firefox = { -brand-name-firefox }
 sub-navigation-compare-browsers = Keñveriañ merdeerioù
+sub-navigation-chromebook = { -brand-name-chromebook }
 sub-navigation-enterprise = { -brand-name-enterprise }
