@@ -10,6 +10,11 @@
 
 m24-home-welcome-to-mozilla = Bienvenido a { -brand-name-mozilla }
 
+## Products
+
+m24-home-thunderbird = { -brand-name-thunderbird }
+m24-home-firefox-enterprise = { -brand-name-firefox-enterprise }
+
 ## Media Springboard
 
 m24-home-the-guardian = El Guardián

@@ -76,3 +76,5 @@ firefox-developer-view-the-release = Vea las <a { $attrs }>notas de la versión<
 firefox-developer-developer-tools-user = Documentos de usuario de herramientas para desarrolladores
 firefox-developer-mdn-web-docs = { -brand-name-mdn-web-docs }
 firefox-developer-resources-for-developers = Recursos para desarrolladores, por desarrolladores
+firefox-developer-mdn-updates = Actualizaciones
+firefox-developer-mdn-the-web-doesnt-have = La web no tiene un registro de cambios, pero { -brand-name-mdn } puede ayudarte. Puedes personalizar y filtrar los cambios de compatibilidad según los navegadores o la categoría tecnológica que te interese, ya sea JavaScript, CSS, etc.
