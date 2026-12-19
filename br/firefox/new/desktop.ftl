@@ -13,6 +13,7 @@ firefox-desktop-download-all-your-devices = Stailhit { -brand-name-firefox } war
 # The strong tag wraps a word that gets highlighted with a colorful underline for emphasis. The underline breaks if it is on two words, please omit the strong tags if they need to be around multiple words in your language
 firefox-desktop-download-do-it-all = Grit <strong>pep tra</strong> gant { -brand-name-firefox }
 firefox-desktop-download-search-engine-options = Dibaboù al lusker klask
+firefox-desktop-download-bookmarks-manager = Merañ ar sinedoù
 firefox-desktop-download-reader-mode = Mod lenn
 firefox-desktop-download-spell-check = Gwiriañ ar reizhskrivañ
 firefox-desktop-download-pinned-tabs = Ivinelloù spilhennet

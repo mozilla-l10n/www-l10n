@@ -21,7 +21,9 @@ vpn-mac-downloading-mozilla-vpn = O pellgargañ { -brand-name-mozilla-vpn } evit
 
 vpn-download-unable-to-download = N’haller ket pellgargañ { -brand-name-mozilla-vpn }
 vpn-open-the-file = 1. Digorit ar restr
+vpn-launch-the-app = 2. Digorit an arload
 vpn-login-or-signup = 3. Kennaskit pa lakait hoc'h anv
+vpn-turn-on-vpn = 4. Enaouit ar VPN
 
 ## FAQ Strings
 

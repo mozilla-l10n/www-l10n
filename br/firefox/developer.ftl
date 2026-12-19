@@ -28,4 +28,5 @@ firefox-developer-style-editor = Embanner a Stilioù
 firefox-developer-learn-more-about-style = Gouzout hiroc’h diwar-benn an Embanner Stiloù
 firefox-developer-new-tools = Ostilhoù nevez
 firefox-developer-firefox-devtools = { -brand-name-firefox-devtools }
+firefox-developer-faster-innovation = Titouroù buanoc’h
 firefox-developer-firefox-developer-edition-sends = { -brand-name-firefox-developer-edition } a gas ent emgefreek evezhiadennoù da v{ -brand-name-mozilla }.

@@ -13,4 +13,5 @@ mobile-ios-send-a-download-link-to-your = Kas ul liamm pellgargañ d’ho pellgo
 mobile-ios-scan-the-qr-code-to-get-started = C’hwilerviñ ar c’hod QR evit stagañ ganti
 mobile-ios-scan-alt-text = C’hwilerviñ ar c’hod QR evit tapout { -brand-name-firefox } war { -brand-name-ios }
 mobile-ios-make-firefox-your = Lakaat { -brand-name-firefox } da vezañ ho merdeer dre ziouer
+mobile-ios-find-it-all = Kavit pep tra buanoc’h
 mobile-ios-about-mozilla = Diwar-benn { -brand-name-mozilla }
