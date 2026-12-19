@@ -14,11 +14,21 @@ m24-home-welcome-to-mozilla = Bienvenido a { -brand-name-mozilla }
 
 m24-home-thunderbird = { -brand-name-thunderbird }
 m24-home-firefox-enterprise = { -brand-name-firefox-enterprise }
+m24-home-mozilla-vpn = { -brand-name-mozilla-vpn }
+m24-home-mozilla-monitor = { -brand-name-mozilla-monitor }
+m24-home-firefox-relay = { -brand-name-firefox-relay }
+m24-home-0din = { -brand-name-0din }
+m24-home-tabstack = { -brand-name-tabstack }
+
+## AI gallery
+
+m24-home-mozilla-builders-v2 = { -brand-name-mozilla-builders }
 
 ## Media Springboard
 
 m24-home-the-guardian = El Guardián
 m24-home-axios = Axios
+m24-home-mozilla = { -brand-name-mozilla }
 
 ## Issues
 

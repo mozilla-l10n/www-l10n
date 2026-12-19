@@ -12,6 +12,9 @@ navigation-refresh-mozilla-manifesto = Manifiesto { -brand-name-mozilla }
 navigation-refresh-mozilla-foundation = { -brand-name-mozilla-foundation }
 navigation-refresh-get-involved = Involúcrate
 navigation-refresh-blog = Blog
+navigation-refresh-mozilla-builders = { -brand-name-mozilla-builders }
+navigation-refresh-mozilla-ai-v3 = { -brand-name-mozilla-ai-v2 }
+navigation-refresh-mozilla-ventures-v2 = { -brand-name-mozilla-ventures }
 
 ## Firefox
 
@@ -29,5 +32,11 @@ navigation-refresh-firefox-blog = Blog de { -brand-name-firefox }
 
 navigation-refresh-products = Productos
 navigation-refresh-close-products-menu = Cerrar el menú Productos
+navigation-refresh-mozilla-monitor-v2 = { -brand-name-mozilla-monitor }
+navigation-refresh-mozilla-vpn-v2 = { -brand-name-mozilla-vpn }
 navigation-refresh-mdn-plus = { -brand-name-mdn-plus }
 navigation-refresh-thunderbird = { -brand-name-thunderbird }
+navigation-refresh-firefox-enterprise = { -brand-name-firefox-enterprise }
+navigation-refresh-0din = { -brand-name-0din }
+navigation-refresh-tabstack = { -brand-name-tabstack }
+navigation-refresh-otari = { -brand-name-otari }
