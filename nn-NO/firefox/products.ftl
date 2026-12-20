@@ -46,7 +46,7 @@ firefox-products-get-relay = Få { -brand-name-firefox-relay }
 ## VPN
 
 firefox-products-mozilla-vpn = { -brand-name-mozilla-vpn }
-firefox-products-surf-stream-and-get-work-done = Surf, strøym og få jobben gjort på serverar i over 30 land for eit sikkert internettsamband med eit nytt perspektiv.
+firefox-products-surf-stream-and-get-work-done = Surf, strøym og få jobben gjort på serverar i over 30 land med ei sikker internettilkopling og eit nytt perspektiv.
 firefox-products-get-mozilla-vpn = Last ned { -brand-name-mozilla-vpn }
 
 ## MDN Plus
