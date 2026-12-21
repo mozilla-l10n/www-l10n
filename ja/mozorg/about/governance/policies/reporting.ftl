@@ -6,7 +6,6 @@
 
 reporting-community-participation = コミュニティ参加ガイドライン
 reporting-how-to-report-violations = コミュニティ参加ガイドラインの違反報告方法
-reporting-this-document-provides = 本書では、{ -brand-name-mozilla } のコミュニティ参加ガイドラインの違反を理解し、報告するハイレベルな情報が記載されています。
 reporting-from-the-community-participation = <a href="{ $cpg }">コミュニティ参加ガイドライン</a>抜粋:
 reporting-the-heart-of-mozilla-is = { -brand-name-mozilla } の中核には人間があります。Mozilla は人間を優先し、世界各地からの当団体への貢献者の多様性を認めて尊重するために最大限努力します。{ -brand-name-mozilla } プロジェクトでは、私たちのコミュニティ内における私たちと目標を共にする人々の健全で建設的な貢献を、すべて歓迎します。したがって、Mozilla では、全員が安全で積極的なコミュニティのエクスペリエンスを創出するために、本行動規範を採用し、コミュニティ参加ガイドラインに同意し、それを順守することを参加者全員に求めています。
 reporting-this-document-is-intended = 本書は、{ -brand-name-mozilla } のコミュニティが健全であること、全ての人々に門戸が開かれているものであることを確実にする責任を持つ人々と、既存の文書やプロセスをつなぐものとなることを目的としています。
@@ -16,14 +15,12 @@ reporting-how-to-give-a-report = 報告の送付方法
 reporting-if-you-believe-someone = 誰かが身体的危険に瀕していると考えられる場合は、地域の緊急電話番号に電話連絡してください。
 reporting-if-you-have-a-report-by = <strong>報告者・被報告者</strong><em>ともに</em>寄稿者である場合 (たとえば、<strong>ある寄稿者</strong>が<strong>別の寄稿者</strong>に関して報告する場合)、<a href="{ $community_hotline }">コミュニティ参加ガイドライン</a>のホットラインに報告する必要があります。
 reporting-if-you-have-a-report-by-email = <strong>報告者・被報告者</strong><em>ともに</em>寄稿者である場合 (たとえば、<strong>ある寄稿者</strong>が<strong>別の寄稿者</strong>に関して報告する場合)、<a href="{ $mailto_report }">cpg-report@mozilla.com</a> に報告する必要があります。
-reporting-if-you-have-a-report-about-employee = <strong>従業員</strong>に関する報告がある場合は、<a href="{ $employee_hotline }">{ -brand-name-mozilla }従業員ホットライン</a>で報告してください。あなたが従業員で報告書を提出する必要がある場合は、{ -brand-name-mozilla } の社内方針および手順を参照して、利用可能な報告方法を確認してください。
 reporting-put-another-way = 別の方法で説明します。
 reporting-by = 報告者
 reporting-employee = 従業員
 reporting-contributor = 寄稿者
 reporting-about = 会社概要
 reporting-employee-hotline = 従業員ホットライン
-reporting-internal-policies = { -brand-name-mozilla } の社内方針および手順を参照
 reporting-contractor = 請負業者
 reporting-vendor = ベンダー
 reporting-if-someone-reports-to = 誰かに報告された場合

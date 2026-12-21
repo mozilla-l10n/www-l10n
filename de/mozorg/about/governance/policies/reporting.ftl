@@ -6,7 +6,6 @@
 
 reporting-community-participation = Richtlinien für das Mitwirken in der Community – Wie Vorfälle gemeldet werden
 reporting-how-to-report-violations = Wie Verletzungen der Richtlinien für das Mitwirken in der Community gemeldet werden
-reporting-this-document-provides = Dieses Dokument enthält allgemeine Informationen zum Verständnis und zur Meldung von Verletzungen der Richtlinien für das Mitwirken in der Community von { -brand-name-mozilla }.
 reporting-from-the-community-participation = Aus den <a href="{ $cpg }">Richtlinien für das Mitwirken in der Community</a>:
 reporting-the-heart-of-mozilla-is = Im Kern von { -brand-name-mozilla } stehen die Menschen. Für uns kommen Menschen zuerst und wir setzen alles daran, die Vielfalt der Mitwirkenden weltweit anzuerkennen, zu schätzen und zu respektieren. Das { -brand-name-mozilla }-Projekt heißt Beiträge von jedem willkommen, der unser Ziele teilt und auf gesunde und konstruktive Weise an unserer Community mitwirken möchte. Daher haben wir diesen Verhaltenskodex entwickelt und fordern von allen, die mitwirken, dass sie ihm zustimmen und diese Richtlinien für das Mitwirken in der Community einhalten, um uns zu helfen, eine sichere und positive Community-Erfahrung für alle zu ermöglichen.
 reporting-this-document-is-intended = Dieses Dokument ist als Schnittstelle mit bestehenden Dokumenten, Prozessen und den Personen gedacht, die dafür verantwortlich sind, dass die { -brand-name-mozilla }-Community für alle angenehm und inklusiv sind.
@@ -16,14 +15,12 @@ reporting-how-to-give-a-report = Wie Meldung erstattet wird
 reporting-if-you-believe-someone = Falls du glaubst, dass jemand in physischer Gefahr ist, ruf deine lokale Notrufnummer an.
 reporting-if-you-have-a-report-by = Falls eine Meldung <strong>von <em>und</em> über</strong> einen Mitwirkenden erstattet wird, (z. B. <strong>von</strong> einem Mitwirkenden <strong>über</strong> einen anderen), solltest du über die <a href="{ $community_hotline }">Hotline zu den Richtlinien für das Mitwirken in der Community</a> Meldung erstatten.
 reporting-if-you-have-a-report-by-email = Falls eine Meldung <strong>von <em>und</em> über</strong> einen Mitwirkenden erstattet wird, (z. B. <strong>von</strong> einem Mitwirkenden <strong>über</strong> einen anderen), solltest du per E-Mail an <a href="{ $mailto_report }">cpg-report@mozilla.com</a> Meldung erstatten.
-reporting-if-you-have-a-report-about-employee = Falls du eine Meldung über <strong>Mitarbeitende</strong> hast, solltest du sie über die <a href="{ $employee_hotline }">{ -brand-name-mozilla } Mitarbeiter-Hotline</a> melden. Wenn du ein Mitarbeiter oder eine Mitarbeiterin bist und etwas melden möchtest, schaue dir bitte die internen Richtlinien und Abläufe von { -brand-name-mozilla } an, um zu erfahren, welche Möglichkeiten du für eine Meldung hast.
 reporting-put-another-way = Anders ausgedrückt …
 reporting-by = Von
 reporting-employee = Mitarbeiter
 reporting-contributor = Mitwirkende
 reporting-about = Über
 reporting-employee-hotline = Mitarbeiter-Hotline
-reporting-internal-policies = Beziehe dich auf die internen Richtlinien und Abläufe von { -brand-name-mozilla }
 reporting-contractor = Auftragnehmer
 reporting-vendor = Anbieter
 reporting-if-someone-reports-to = Wenn jemand Folgendes meldet…

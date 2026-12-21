@@ -34,7 +34,6 @@ about-a-global-view = Une vision globale
 about-with-offices-all-over-the = Avec <a href="{ $url }">des bureaux partout dans le monde</a>, nous envisageons Internet depuis plusieurs cultures et plusieurs contextes.
 about-san-francisco = San Francisco
 about-talking-tech-issues-irl = Discussions à bâtons rompus sur les problèmes de la tech
-about-in-mozillas-multi-award-winning = Dans IRL, le podcast multirécompensé de { -brand-name-mozilla }, notre présentatrice Bridget Todd échange avec les personnes qui modèlent le futur d’Internet et de l’IA.
 
 # The number inside the strong tag will be big, bold, and on its own line. Remove the strong tag if you need to put the number in the middle of the phrase.
 about-2000-non-employee-guests-welcomed = <strong>2 000</strong> visiteurs accueillis chaque année.
