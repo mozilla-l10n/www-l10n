@@ -5,7 +5,7 @@
 
 ### URL: https://www-dev.allizom.org/firefox/whatsnew/
 
-whatsnew-s2d-download-firefox-for-android = { -brand-name-android } және { -brand-name-ios } үшін { -brand-name-firefox } қолданбасын жүктеп алыңыз
-whatsnew-s2d-download-firefox-for-your = { -brand-name-firefox } қолданбасын өз смартфоныңыз не планшетіңіз үшін жүктеп алыңыз.
+whatsnew-s2d-download-firefox-for-android = { -brand-name-android } және { -brand-name-ios } жүйелеріне арналған { -brand-name-firefox } браузерін жүктеп алыңыз
+whatsnew-s2d-download-firefox-for-your = Смартфоныңыз бен планшетіңізге арналған { -brand-name-firefox } браузерін жүктеп алыңыз.
 # An accessible label for a QR code image
 whatsnew-s2d-qr-code-alt = Осы QR кодын сканерлеңіз

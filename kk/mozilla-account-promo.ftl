@@ -4,7 +4,7 @@
 
 # Variables
 #   $class (string) = CSS Class name for banner title
-moz-account-promo-title = Бір логин. <br> <span { $class }>Барлық</span> { -brand-name-mozilla }.
+moz-account-promo-title = Бір тіркелгімен кіріңіз. <br> { -brand-name-mozilla } өнімдерінің <span { $class }>бәрін</span> қолданыңыз.
 # Variables
 #   $sign_in_url - link to
 #   $learn_more_url - link to https://www.mozilla.org/en-US/firefox/accounts/

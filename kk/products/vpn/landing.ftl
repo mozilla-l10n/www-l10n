@@ -6,17 +6,17 @@
 ### URL: https://www-dev.allizom.org/products/vpn/invite/
 
 vpn-landing-invite-page-title = Күту тізіміне қосылу: { -brand-name-mozilla-vpn }
-vpn-landing-invite-page-desc-v2 = { -brand-name-mozilla-vpn } сіздің аймағыңызда қолжетімді болғанда хабарландыру алыңыз.
-vpn-landing-invite-page-heading = VPN күту тізіміне қосылу
-vpn-landing-invite-email-label = Электрондық пошта адресіңіз қандай?
+vpn-landing-invite-page-desc-v2 = { -brand-name-mozilla-vpn } аймағыңызда қолжетімді болғанда хабарлама алыңыз.
+vpn-landing-invite-page-heading = VPN қызметінің күту тізіміне қосылу
+vpn-landing-invite-email-label = Эл. пошта адресіңіз қандай?
 vpn-landing-invite-required-label = Міндетті
 # Only localize "yourname". Do not change "@example.com".
-vpn-landing-invite-email-placeholder = yourname@example.com
+vpn-landing-invite-email-placeholder = atyngyz@example.com
 vpn-landing-invite-country-label = Қай елде тұрасыз?
-vpn-landing-invite-language-label = Өзіңіздің таңдамалы тілді таңдаңыз.
+vpn-landing-invite-language-label = Өзіңізге ыңғайлы тілді таңдаңыз.
 # Variables:
 #   $privacy (url) - link to https://www.mozilla.org/privacy/subscription-services/
-vpn-landing-invite-privacy-policy = «Күту тізіміне қосылу» батырмасын шерту арқылы сіз біздің <a href="{ $privacy }">Жекелік саясатымызға</a> келісесіз.
-vpn-landing-invite-your-information = Сіздің ақпаратыңыз тек платформаның қолжетімділігі туралы хабарлау үшін пайдаланылады.
-vpn-landing-invite-thanks-heading = Рақмет! Сіз тізімдесіз
-vpn-landing-invite-thanks-desc = { -brand-name-mozilla-vpn } аймағыңызда қолжетімді болған соң, біз сізге электрондық пошта жібереміз.
+vpn-landing-invite-privacy-policy = «Күту тізіміне қосылу» батырмасын бассаңыз, <a href="{ $privacy }">Жекелік саясатымызбен</a> келісесіз.
+vpn-landing-invite-your-information = Ақпаратыңызды қызметтің қолжетімді болғанын хабарлау үшін ғана қолданамыз.
+vpn-landing-invite-thanks-heading = Рақмет! Күту тізіміне қосылдыңыз
+vpn-landing-invite-thanks-desc = { -brand-name-mozilla-vpn } аймағыңызда қолжетімді болғанда, эл. пошта арқылы хабарлаймыз.

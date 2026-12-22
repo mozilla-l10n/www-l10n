@@ -8,21 +8,21 @@
 # HTML page title and main title
 privacy-principles-data-privacy-principles = Деректердің жекелік қағидаттары
 # HTML page description
-privacy-principles-mozilla-is-an-open-source = { -brand-name-mozilla } - ашық кодты жоба, оның мақсаты - сіздің интернетпен жұмысыңызды жақсарту. Бұл біздің жекелік саясатының негізі болып табылады.
+privacy-principles-mozilla-is-an-open-source = { -brand-name-mozilla } — Интернетті қолдануды жақсартуды көздейтін, бастапқы коды ашық жоба. Жекелікті қорғауда осы мақсатты басшылыққа аламыз.
 # Variables:
 #   $link (url) - link to https://www.mozilla.org/about/manifesto/
-privacy-principles-the-following-five-principles = Келесі бес қағидат <a href="{ $link }">{ -brand-name-mozilla } манифестінен</a> шығады және біздің жұмысымыз туралы келесі аймақтарда ақпаратты береді:
-privacy-principles-develop-our-products = өнімдер және қызметтерімізді жасау
-privacy-principles-manage-user-data-we-collect = біз жинайтын пайдаланушылар деректерін басқару
+privacy-principles-the-following-five-principles = Мына бес қағидат <a href="{ $link }">{ -brand-name-mozilla } манифесінен</a> туындайды. Оларды мына істерде басшылыққа аламыз:
+privacy-principles-develop-our-products = өнімдеріміз бен қызметтерімізді әзірлеу
+privacy-principles-manage-user-data-we-collect = жиналған пайдаланушы деректерін басқару
 privacy-principles-select-and-interact-with = серіктестерді таңдап, олармен өзара әрекеттесу
-privacy-principles-shape-our-public-policy = публикалық саясатты және түсіндірме жұмыстарын пішімдеу
-privacy-principles-no-surprises = Тосын сыйларсыз
-privacy-principles-use-and-share-information = Ақпаратты айқын түрде және пайдаланушы пайдасына әкелетін түрде қолданып, бөлісу.
-privacy-principles-user-control = Басқару пайдаланушы қолында
+privacy-principles-shape-our-public-policy = мемлекеттік саясат пен құқық қорғау жұмысымызды айқындау
+privacy-principles-no-surprises = Күтпеген әрекеттерге жол бермеу
+privacy-principles-use-and-share-information = Ақпаратты пайдаланушыға түсінікті әрі пайдалы түрде қолданыңыз және бөлісіңіз.
+privacy-principles-user-control = Басқару пайдаланушының қолында
 privacy-principles-develop-products-and = Пайдаланушы өз деректерін және желідегі әрекеттерін басқара алатындай өнімдерді жасау және ең жақсы іс-тәжірибелерді қолданатындай түсіндіру.
-privacy-principles-limited-data = Шектелген деректер
-privacy-principles-collect-what-we-need = Тек керек деректі жинап, мүмкін жерде олардан жеке ақпаратты өшіру және керек емес кезінде ол деректерді өшіру.
-privacy-principles-sensible-settings = Саналы баптаулар
-privacy-principles-design-for-a-thoughtful = Қауіпсіздік және пайдаланушы әдеттерінің арасында ақылмен істелген теңгерімді қамтамасыз ету.
+privacy-principles-limited-data = Деректерді шектеу
+privacy-principles-collect-what-we-need = Қажетті деректі ғана жинап, мүмкін болса оны адаммен байланыстыратын белгілерді өшіріңіз. Дерек қажет болмай қалса, оны өшіріңіз.
+privacy-principles-sensible-settings = Орынды баптаулар
+privacy-principles-design-for-a-thoughtful = Қауіпсіздік пен қолдану ыңғайлылығының теңгерімін сақтаңыз.
 privacy-principles-defense-in-depth = Көпдеңгейлі қорғаныс
-privacy-principles-maintain-multi-layered = Бірнеше деңгейлі бақылауды қолданып, көбі публикалық тексеруден өткен қауіпсіздік іс-тәжірибелерін қолдану.
+privacy-principles-maintain-multi-layered = Бірнеше қорғаныс деңгейін қолданыңыз. Қауіпсіздік шараларының көбін кез келген адам тексере алады.
