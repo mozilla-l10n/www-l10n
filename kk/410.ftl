@@ -6,17 +6,17 @@
 ### URL: https://www-dev.allizom.org/410/
 
 page-gone-title = Бұл бет өшірілген
-page-gone-body = Кешіріңіз, бірақ бұл мазмұн енді қолжетімді емес. Қосымша ақпаратты төмендегі сілтемелердің кейбірін ашу арқылы ала аласыз.
+page-gone-body = Кешіріңіз, бұл мазмұн енді қолжетімді емес. Жаңарақ ақпаратты төмендегі сілтемелерден таба аласыз.
 gone-page-go-back = Артқа
 # Variables:
 #   $home (attr) - attributes to be added to the <a> tag - href="https://mozilla.org"
-gone-page-go-home = Сайтты оның <a { $home }>басты бетінен</a> бастап қарауды бастаңыз.
+gone-page-go-home = Сайтты <a { $home }>басты бетінен</a> бастап қараңыз.
 # Variables:
 #   $blog (attr) - attributes to be added to the <a> tag - href="https://blog.mozilla.org/"
-gone-page-search-blog = <a { $blog }>{ -brand-name-mozilla } блогында</a> іздеу.
+gone-page-search-blog = <a { $blog }>{ -brand-name-mozilla } блогынан</a> іздеңіз.
 # Variables:
 #   $products (attr) - attributes to be added to the <a> tag - href="/products/"
-gone-page-browse-products = Біздің <a { $products }>өнімдерімізді</a> шолыңыз.
+gone-page-browse-products = <a { $products }>Өнімдерімізді</a> қарап шығыңыз.
 # Variables:
 #   $support (attr) - attributes to be added to the <a> tag - href="https://support.mozilla.org/"
-gone-page-visit-support = <a { $support }>{ -brand-name-mozilla } қолдау қызметін</a> шолыңыз.
+gone-page-visit-support = <a { $support }>{ -brand-name-mozilla } қолдау</a> сайтына өтіңіз.

@@ -12,7 +12,7 @@ firefox-quantum-was = { -brand-name-firefox-quantum } { -brand-name-firefox } ә
 # https://blog.mozilla.org/blog/2017/11/14/introducing-firefox-quantum/
 learn-more-about = { -brand-name-firefox-quantum } туралы көбірек біліңіз
 privacy-first = Жекелік бірінші орында
-firefox-doesnt-spy = { -brand-name-firefox } желіде сізді бақыламайды. Біз көптеген белгілі үшінші тараптық трекер кукилерін тоқтатып, сізге толық бақылау береміз.
+firefox-doesnt-spy = { -brand-name-firefox } желідегі әрекеттеріңізді аңдымайды. Біз үшінші тараптың бақылауға арналған көптеген белгілі cookie файлдарын бұғаттаймыз, ал басқару өз қолыңызда қалады.
 super-fast = Өте жылдам
 get-speed-and = Жылдамдық пен қауіпсіздікті алыңыз. { -brand-name-firefox } жылдам, өйткені біз сіздің әрекеттеріңізді бақыламаймыз.
 always-evolving = Әрқашан даму үстінде
