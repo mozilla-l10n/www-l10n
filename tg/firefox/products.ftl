@@ -13,6 +13,10 @@ firefox-products-products = Маҳсулот
 firefox-products-firefox-beginning-v2 = Браузери «{ -brand-name-firefox }» танҳо нуқтаи ибтидо аст.
 firefox-products-mozillas-family-of-products-sentence = Ҳамаи маҳсулоти оилаи «{ -brand-name-mozilla }» бо ҳадафи бехатарӣ ва истифодаи оқилонаи Интернет барои шумо тарҳрезӣ шудаанд.
 
+## Section headings
+
+firefox-products-tabs-business = Барои тиҷорат
+
 ## Firefox
 
 firefox-products-firefox = { -brand-name-firefox }
@@ -22,6 +26,7 @@ firefox-products-get-the-browser-that-blocks = Браузереро гиред, 
 
 firefox-products-firefox-focus = { -brand-name-firefox-focus }
 firefox-products-your-dedicated-privacy = Браузери хусусии шумо, ки бо ҳадафи ҳифзи махфияти шумо сохта шудааст ва дорои муҳофизати дарунсохт бар зидди васоити пайгирӣ ва бастани реклама мебошад.
+firefox-products-get-focus = «{ -brand-name-firefox-focus }»-ро ба даст оред
 
 ## Monitor
 
