@@ -132,11 +132,11 @@ firefox-desktop-download-almost-there = Сәл қалды!
 # The strong tag wraps a word that gets highlighted with a colorful underline for emphasis. The underline breaks if it is on two words, please omit the strong tags if they need to be around multiple words in your language
 firefox-desktop-download-now-else = Енді { -brand-name-firefox } браузерін <strong>орнатуды</strong> аяқтаңыз.
 # The strong tag wraps a word that gets highlighted with a colorful underline for emphasis. The underline breaks if it is on two words, please omit the strong tags if they need to be around multiple words in your language
-firefox-desktop-download-now-windows = Енді жаңа ғана жүктеп алған орнатқышты іске қосыңыз.
+firefox-desktop-download-now-windows = Енді жаңа ғана жүктеп алған <strong>орнатқышты</strong> іске қосыңыз.
 # The strong tag wraps a word that gets highlighted with a colorful underline for emphasis. The underline breaks if it is on two words, please omit the strong tags if they need to be around multiple words in your language
 firefox-desktop-download-now-mac = Енді жаңа ғана жүктеп алған файлды <strong>ашыңыз</strong>.
 # the strong tag wraps a word that gets highlighted with a colorful underline for emphasis. The underline breaks if it is on two words, please omit the strong tags if they need to be around multiple words in your language
-firefox-desktop-download-select-linux = Төменнен жүктеп алу нұсқасын таңдаңыз
+firefox-desktop-download-select-linux = Төменнен жүктеп алу <strong>нұсқасын</strong> таңдаңыз
 # Variables:
 #   $attrs (attrs) - link to https://support.mozilla.org/products/firefox/download-and-install
 firefox-desktop-download-get-help = Қиындық туды ма? <a { $attrs }>Орнату бойынша көмек алыңыз</a>.
