@@ -5,4 +5,5 @@
 
 ### URL: https://www-dev.allizom.org/?xv=trailhead (Previous homepage version)
 
+home-mission-driven = Sturiet gant ur gefridi. Lusket gant an dud.
 home-cta-get-vpn = Tapout { -brand-name-mozilla-vpn }
