@@ -82,7 +82,7 @@ firefox-desktop-download-go-from-light = Көңіл күйіңізге не қа
 firefox-desktop-download-tweak-your-settings = Баптауларыңызды реттеңіз
 firefox-desktop-download-theres-no-need = Интернетті өзіңізге ыңғайлы етіп шолыңыз: жаңа бетті, іздеу жолағын, бетбелгілерді және басқа мүмкіндіктерді баптаңыз.
 # The strong tag wraps a word that gets highlighted with a colorful underline for emphasis. The underline breaks if it is on two words, please omit the strong tags if they need to be around multiple words in your language
-firefox-desktop-download-backed-by-the = Адамдар мүддесін бірінші орынға қоятын коммерциялық емес ұйым қолдайды
+firefox-desktop-download-backed-by-the = Адамдар мүддесін бірінші орынға қоятын <strong>коммерциялық емес</strong> ұйым қолдайды
 firefox-desktop-download-challenging-the-status = 1998 жылдан бері қалыптасқан жағдайға қарсы тұру
 firefox-desktop-download-your-privacy-comes = Сіздің жекелігіңіз бірінші орында
 # The strong tag wraps a word that gets highlighted with a colorful underline for emphasis. The underline breaks if it is on two words, please omit the strong tags if they need to be around multiple words in your language
