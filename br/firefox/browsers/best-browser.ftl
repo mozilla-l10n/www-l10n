@@ -5,4 +5,6 @@
 
 ### URL: https://www-dev.allizom.org//firefox/browsers/best-browser/
 
+best-browser-privacy-speed-and-security = Prevezded, tizh ha surentez.
+best-browser-a-browser-that-minds = Ur merdeer hag a zouj ouzh ho puhez prevez.
 best-browser-take-control-of-your = Adperc’hennit ho merdeer.
