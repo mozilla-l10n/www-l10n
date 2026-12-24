@@ -7,7 +7,7 @@
 
 firefox-accounts-enter-your-email-address = Lakait ho chomlec’h postel da gregiñ ganti.
 firefox-accounts-already-have-an-account = Ur gont ho peus dija?
-firefox-accounts-sign-in = Kennaskañ
+firefox-accounts-sign-in = Kennaskit
 mozilla-accounts-already = Ur { -brand-name-mozilla-account } ho peus dija. Gourc’hemennoù!
 firefox-accounts-manage = Merañ ho kont
 mozilla-account-header = { -brand-name-mozilla-account }
