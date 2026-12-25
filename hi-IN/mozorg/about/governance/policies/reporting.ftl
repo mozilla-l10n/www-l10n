@@ -6,7 +6,6 @@
 
 reporting-community-participation = सामुदायिक भागीदारी दिशानिर्देश - कैसे रिपोर्ट करें
 reporting-how-to-report-violations = सामुदायिक भागीदारी दिशानिर्देश के उल्लंघन की रिपोर्ट कैसे करें
-reporting-this-document-provides = यह दस्तावेज़ { -brand-name-mozilla } के सामुदायिक भागीदारी दिशानिर्देशों के उल्लंघन को समझने और रिपोर्ट करने के लिए उच्च-स्तरीय जानकारी प्रदान करता है।
 reporting-from-the-community-participation = <a href="{ $cpg }">सामुदायिक भागीदारी दिशानिर्देश</a> से:
 reporting-the-heart-of-mozilla-is = { -brand-name-mozilla } का कार्य-उद्देश्य लोगों पर केंद्रित है। हम लोगों को प्राथमिकता देते हैं और अपने वैश्विक योगदानकर्ताओं की विविधता को पहचानने, उसकी सराहना करने और सम्मान करने के लिए अपना सर्वोत्तम प्रयास करते हैं। { -brand-name-mozilla } परियोजना उन सभी से सहयोग का स्वागत करती है जिनके लक्ष्य हमारे लक्ष्य से मिलते हैं और जो हमारे समुदाय में स्वस्थ्य और रचनात्मक तरीके से योगदान देना चाहते हैं। इस प्रकार, हमने यह आचार-संहिता अपनाई है और योगदान करने वाले सभी लोगों के लिए इन सामुदायिक भागीदारी दिशानिर्देशों से सहमत होने और उनका अनुपालन करना आवश्यक बनाया है, ताकि हमें सभी के लिए सुरक्षित और सकारात्मक सामुदायिक अनुभव बनाने में सहायता मिले।
 reporting-this-document-is-intended = यह दस्तावेज़ मौजूदा दस्तावेज़ों, प्रक्रियाओं और { -brand-name-mozilla } समुदाय को स्वस्थ और समावेशी बनाने के लिए ज़िम्मेदार लोगों के लिए एक इंटरफ़ेस के रूप में बनाई गई है।
@@ -16,14 +15,12 @@ reporting-how-to-give-a-report = रिपोर्ट कैसे दें
 reporting-if-you-believe-someone = अगर आप मानते हैं कि किसी को खतरा है तो स्थानीय आपातकालीन नंबर पर कॉल करें।
 reporting-if-you-have-a-report-by = अगर आपके पास योगदानकर्ता (उदाहरण के लिए, एक योगदानकर्ता <strong>दूसरे </strong> योगदानकर्ता के <strong>बारे में</strong> रिपोर्ट करता है) <strong> की ओर से <em>और</em> उसके बारे में </strong> कोई रिपोर्ट है, तो आपको <a href="{ $community_hotline }">सामुदायिक भागीदारी दिशानिर्देश हॉटलाइन</a> पर रिपोर्ट करना चाहिए।
 reporting-if-you-have-a-report-by-email = अगर आपके पास योगदानकर्ता (उदाहरण के लिए, <strong>एक</strong> योगदानकर्ता दूसरे योगदानकर्ता के <strong>बारे</strong> में रिपोर्ट करता है) <strong>की ओर से <em>और</em> उसके बारे में</strong>कोई रिपोर्ट है, तो आपको <a href="{ $mailto_report }">cpg-report@mozilla.com</a> पर रिपोर्ट करना चाहिए।
-reporting-if-you-have-a-report-about-employee = अगर <strong>किसी कर्मचारी</strong> के बारे में आपकी कोई शिकायत है, तो आपको उसे <a href="{ $employee_hotline }">{ -brand-name-mozilla } कर्मचारी हॉटलाइन</a> पर रिपोर्ट करना चाहिए। अगर आप कर्मचारी हैं और कोई रिपोर्ट सबमिट करना चाहते हैं, तो आपके लिए उपलब्ध रिपोर्टिंग विकल्पों को जानने-समझने के लिए कृपया { -brand-name-mozilla } की आंतरिक नीतियों और प्रक्रियाओं को देखें।
 reporting-put-another-way = दूसरे तरीके से…
 reporting-by = द्वारा
 reporting-employee = कर्मचारी
 reporting-contributor = योगदानकर्ता
 reporting-about = बारे में
 reporting-employee-hotline = कर्मचारी हॉटलाइन
-reporting-internal-policies = { -brand-name-mozilla } की आंतरिक नीतियां और प्रक्रियाएं देखें
 reporting-contractor = ठेकेदार
 reporting-vendor = विक्रेता
 reporting-if-someone-reports-to = अगर आपको कोई रिपोर्ट करता है…
