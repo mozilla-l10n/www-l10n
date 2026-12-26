@@ -44,5 +44,7 @@ vpn-download-we-never-log = Vi logger, sporer eller deler aldrig dine netværksd
 vpn-download-previous-versions = Hent tidligere versioner til { -brand-name-windows } og { -brand-name-mac-short }
 vpn-download-install-via-flathub = Installer via Flathub
 vpn-download-install-via-apt = Installer via APT
+vpn-download-flathub = Flathub
+vpn-download-apt = APT
 vpn-download-windows = 64-bit
 vpn-download-windows-arm = ARM
