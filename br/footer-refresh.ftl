@@ -3,3 +3,5 @@
 # file, You can obtain one at https://mozilla.org/MPL/2.0/.
 
 footer-refresh-tiktok = TikTok
+footer-refresh-all-languages = An holl yezhoù
+footer-refresh-language = Yezh

@@ -4,8 +4,10 @@
 
 newsletter-form-please-enter-a-valid = Roit ur chomlec'h postel talvoudek mar plij
 newsletter-form-your-email-address = Ho chomlec'h postel
+newsletter-form-please-select-language = Diuzit ur yezh mar plij
 # Only localize "yourname". Do not change "@example.com".
 newsletter-form-yournameexamplecom = postel@skouer.com
+newsletter-form-select-language = Diuzañ ur yezh
 newsletter-form-your-email-here = HO POSTEL AMAÑ
 newsletter-form-get-firefox-news = Kaout keleier a-zivout { -brand-name-firefox }
 # Variables:

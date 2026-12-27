@@ -8,3 +8,4 @@
 vpn-landing-invite-required-label = Rediet
 # Only localize "yourname". Do not change "@example.com".
 vpn-landing-invite-email-placeholder = postel@skouer.bzh
+vpn-landing-invite-language-label = Diuzit ho yezh vuiañ-karet.
