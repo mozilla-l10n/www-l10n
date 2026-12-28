@@ -17,7 +17,7 @@ new-platform-download-in-another = Lejupielādēt citā valodā
 new-platform-need-help = Nepieciešama palīdzība?
 new-platform-download-mozilla-linux = Lejupielādēt { -brand-name-mozilla } { -brand-name-firefox } operētājsistēmai { -brand-name-linux }
 # /firefox/linux/ HTML page description
-new-platform-download-mozilla-desc-linux = Lejupielādējiet { -brand-name-mozilla } { -brand-name-firefox } operētājsistēmai { -brand-name-linux } — bezmaksas tīmekļa pārlūku. { -brand-name-firefox } ir izveidojusi globāla bezpeļņas organizācija, kuras mērķis ir nodrošināt indivīdiem kontroli tiešsaistē. Iegūstiet { -brand-name-firefox } operētājsistēmai { -brand-name-linux } jau šodien!
+new-platform-download-mozilla-desc-linux = Lejupielādē { -brand-name-mozilla } { -brand-name-firefox } { -brand-name-linux } — brīvu tīmekļa pārlūku! { -brand-name-firefox } ir izveidojus vispasaules bezpeļņas apvienība, kuras mērķis ir nodrošināt cilvēkiem pārvaldību tiešsaistē. Iegūsti { -brand-name-firefox } { -brand-name-linux } jau šodien!
 # /firefox/linux/ social sharing title
 new-platform-download-the-fastest-linux = Lejupielādējiet visu laiku ātrāko { -brand-name-firefox } operētājsistēmai { -brand-name-linux }
 # /firefox/linux/ social sharing description
@@ -32,7 +32,7 @@ new-platform-look-under-the-hood = Ieskaties dziļāk. Tāpat kā { -brand-name-
 
 new-platform-download-mozilla-firefox-mac = Lejupielādēt { -brand-name-mozilla } { -brand-name-firefox } operētājsistēmai { -brand-name-mac-short }
 # /firefox/mac/ HTML page description
-new-platform-download-mozilla-firefox-desc-mac = Lejupielādējiet { -brand-name-mozilla } { -brand-name-firefox } priekš { -brand-name-mac-short } — bezmaksas tīmekļa pārlūkus. { -brand-name-firefox } ir izveidojusi globāla bezpeļņas organizācija, kuras mērķis ir nodrošināt indivīdiem kontroli tiešsaistē. Iegūstiet { -brand-name-firefox } priekš { -brand-name-mac-short } jau šodien!
+new-platform-download-mozilla-firefox-desc-mac = Lejupielādē { -brand-name-mozilla } { -brand-name-firefox } { -brand-name-mac-short } — brīvu tīmekļa pārlūku! { -brand-name-firefox } ir izveidojusi vispasaules bezpeļņas apvienības, kuras mērķis ir nodrošināt cilvēkiem pārvaldību tiešsaistē. Iegūsti { -brand-name-firefox } { -brand-name-mac-short } jau šodien!
 # /firefox/mac/ social sharing title
 new-platform-download-the-fastest-mac = Lejupielādējiet visu laiku ātrāko { -brand-name-firefox } operētājsistēmai { -brand-name-mac-short }
 # /firefox/mac/ social sharing description
@@ -47,7 +47,7 @@ new-platform-be-the-master-of-your = Esiet sava domēna saimnieks ar stingru sat
 
 new-platform-download-mozilla-windows = Lejupielādēt { -brand-name-mozilla } { -brand-name-firefox } operētājsistēmai { -brand-name-windows }
 # /firefox/windows/ HTML page description
-new-platform-download-mozilla-desc-windows = Lejupielādējiet { -brand-name-mozilla } { -brand-name-firefox } operētājsistēmai { -brand-name-windows } — bezmaksas tīmekļa pārlūku. { -brand-name-firefox } ir izveidojusi globāla bezpeļņas organizācija, kuras mērķis ir nodrošināt indivīdiem kontroli pār tiešsaistē. Iegūstiet { -brand-name-firefox } operētājsistēmai { -brand-name-windows } jau šodien!
+new-platform-download-mozilla-desc-windows = Lejupielādē { -brand-name-mozilla } { -brand-name-firefox } { -brand-name-windows } — brīvu tīmekļa pārlūku! { -brand-name-firefox } ir izveidojusi vispasaules bezpeļņas apvienība, kuras mērķis ir nodrošināt cilvēkiem pārvaldību tiešsaistē. Iegūsti { -brand-name-firefox } { -brand-name-windows } jau šodien!
 # /firefox/windows/ social sharing title
 new-platform-download-the-fastest-windows = Lejupielādējiet visu laiku ātrāko { -brand-name-firefox } operētājsistēmai { -brand-name-windows }
 # /firefox/windows/ social sharing description
