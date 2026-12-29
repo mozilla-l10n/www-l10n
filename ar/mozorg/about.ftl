@@ -34,7 +34,6 @@ about-a-global-view = نظرة عالمية
 about-with-offices-all-over-the = بفضل <a href="{ $url }">المكاتب المنشورة عبر العالم</a>، نحن نعتبر أن الإنترنت آتٍ من ثقافات وسياقات متعددة.
 about-san-francisco = سان فرانسيسكو
 about-talking-tech-issues-irl = الحديث عن المسائل الفنية IRL
-about-in-mozillas-multi-award-winning = في بودكاست { -brand-name-mozilla } الحائز على العديد من الجوائز، استضاف حديث بريدجت تود العديد من الأشخاص الذين يُشكلون مُستقبل الإنترنت والذكاء الاصطناعي.
 
 # The number inside the strong tag will be big, bold, and on its own line. Remove the strong tag if you need to put the number in the middle of the phrase.
 about-2000-non-employee-guests-welcomed = <strong>2000</strong> ضيف من غير المُوظفين يتم الترحيب بهم كل عام
