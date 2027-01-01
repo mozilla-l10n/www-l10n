@@ -6,9 +6,6 @@
 
 reporting-community-participation = المبادئ التوجيهية للمشاركة المجتمعية - كيفية الإبلاغ
 reporting-how-to-report-violations = كيفية الإبلاغ عن انتهاكات التعليمات التوجيهية للمُشاركة المُجتمعية
-reporting-this-document-provides =
-    تُوفر هذه الوثيقة معلومات عالية المُستوى لفهم انتهاكات
-    التعليمات التوجيهية للمُشاركة في مجتمع { -brand-name-mozilla } والإبلاغ عنها.
 reporting-from-the-community-participation = من <a href="{ $cpg }">التعليمات التوجيهية للمُشاركة في المجتمع</a>:
 reporting-the-heart-of-mozilla-is = قلب { -brand-name-mozilla } ينبض بالمُستخدمين. نضع المُستخدمين في المقام الأول ونبذل قُصارى جُهدنا للتعرّف على تنوع مساهمينا على مستوى العالم ونُقدر ونحترم هذا التنوع يُرحب مشروع { -brand-name-mozilla } بمُساهمات كل من يُشاركنا أهدافنا ويريد المساهمة بطريقة صحية وبناءة داخل مُجتمعنا. وعلى هذا النحو، اعتمدنا مُدونة قواعد السلوك هذه ونطلب من جميع المشاركين الموافقة والالتزام بالتعليمات التوجيهية المُتعلقة بالمشاركة في المجتمع لمساعدتنا في خلق تجربة مُجتمعية آمنة وإيجابية للجميع.
 reporting-this-document-is-intended = تم إعداد هذا المُستند كواجهة للمُستندات الموجودة والعمليات والأشخاص المسؤولين عن ضمان صحة مُجتمعات { -brand-name-mozilla } وشموليتها للجميع.
@@ -18,14 +15,12 @@ reporting-how-to-give-a-report = كيفية الإبلاغ
 reporting-if-you-believe-someone = إذا كُنت تعتقد أن هناك شخص ما مُعرض لخطر جسدي، فاتصل برقم الطوارئ المحلي.
 reporting-if-you-have-a-report-by = إذا كان لديك بلاغ <strong>من قِبل <em>و</em> عن</strong> مساهم (على سبيل المثال، تم رفع البلاغ <strong>بواسطة</strong> أحد المساهمين <strong>عن</strong> مساهم آخر)، فحينها ينبغي رفع البلاغ الخاص بك عبر <a href="{ $community_hotline }">الخط الساخن للتعليمات التوجيهية للمشاركة المجتمعية</a>.
 reporting-if-you-have-a-report-by-email = إذا كان لديك بلاغ <strong>من قِبل <em>و</em> عن</strong> مُساهم (على سبيل المثال، يتم عمل التقرير <strong>بواسطة</strong> أحد المساهمين <strong>عن</strong> مساهم آخر)، حينها يجب عليك تقديم البلاغ الخاص بك عبر <a href="{ $mailto_report }">cpg-report@mozilla.com</a>.
-reporting-if-you-have-a-report-about-employee = إذا كان لديك بلاغ عن <strong>أحد الموظفين</strong>، يُرجى تقديمه عبر <a href="{ $employee_hotline }">الخط الساخن لِموظفي { -brand-name-mozilla }</a>. إذا كنت موظفًا وتحتاج إلى تقديم بلاغ، يُرجى الاطلاع على السياسات والإجراءات الداخلية لدى { -brand-name-mozilla } لِمعرفة خيارات الإبلاغ المتوفرة لك.
 reporting-put-another-way = قدّم طريقة أخرى…
 reporting-by = من قِبل
 reporting-employee = موظف
 reporting-contributor = مساهم
 reporting-about = نبذة عنا
 reporting-employee-hotline = الخط الساخن للمُوظفين
-reporting-internal-policies = يُرجى الاطلاع على السياسات والإجراءات الداخلية لدى { -brand-name-mozilla }
 reporting-contractor = مقاول
 reporting-vendor = بائع
 reporting-if-someone-reports-to = إذا قام شخص ما برفع بلاغ إليك…
